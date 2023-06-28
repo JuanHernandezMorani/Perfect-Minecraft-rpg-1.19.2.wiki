@@ -1,0 +1,1 @@
+Welcome to the Perfect-Minecraft-rpg-1.19.2 wiki!
